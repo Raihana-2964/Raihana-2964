@@ -1,6 +1,6 @@
 # Hi, I'm Raihana! 👋
 
-💻 MCA Student | Aspiring Software Developer | UI/UX Enthusiast
+💻 MCA Student | Aspiring Full-Stack Engineer | Software Development Enthusiast
 
 Welcome to my GitHub profile! I enjoy building practical applications and exploring web development, Android development, and emerging technologies.
 
